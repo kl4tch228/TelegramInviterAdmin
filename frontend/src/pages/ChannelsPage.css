@@ -1,0 +1,93 @@
+.channels-container {
+  width: 100%;
+}
+
+.channels-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 15px;
+}
+
+.channels-table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border-color, #e0e0e0);
+}
+
+.channels-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.channels-table thead {
+  background-color: var(--header-bg, #f5f5f5);
+}
+
+.channels-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-primary, #333);
+  border-bottom: 2px solid var(--border-color, #e0e0e0);
+}
+
+.channels-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-color, #e0e0e0);
+}
+
+.channels-table tbody tr:hover {
+  background-color: var(--row-hover, #f9f9f9);
+}
+
+.link-cell {
+  font-family: monospace;
+  color: var(--link-color, #0066cc);
+}
+
+.admin-cell {
+  color: var(--text-secondary, #666);
+}
+
+.no-admin {
+  color: var(--text-muted, #999);
+  font-style: italic;
+}
+
+.actions-cell {
+  white-space: nowrap;
+}
+
+.actions-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.action-btn:hover {
+  background-color: var(--button-hover, #f0f0f0);
+}
+
+.edit-btn:hover {
+  background-color: #e3f2fd;
+}
+
+.delete-btn:hover {
+  background-color: #ffebee;
+}
+
+.restore-btn:hover {
+  background-color: #e8f5e9;
+}

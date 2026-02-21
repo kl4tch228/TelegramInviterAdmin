@@ -1,0 +1,272 @@
+.logs-container {
+  width: 100%;
+}
+
+.logs-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logs-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logs-count {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.filter-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 8px 20px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+  color: #666;
+  font-weight: 500;
+}
+
+.filter-btn:hover {
+  background: #f0f0f0;
+  border-color: #667eea;
+}
+
+.filter-btn.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.filter-btn.log-type-info.active {
+  background: #17a2b8;
+  border-color: #17a2b8;
+}
+
+.filter-btn.log-type-warning.active {
+  background: #ffc107;
+  border-color: #ffc107;
+  color: #333;
+}
+
+.filter-btn.log-type-error.active {
+  background: #dc3545;
+  border-color: #dc3545;
+}
+
+.filter-btn.log-type-success.active {
+  background: #28a745;
+  border-color: #28a745;
+}
+
+.btn-refresh {
+  padding: 10px 20px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.btn-refresh:hover:not(:disabled) {
+  background: #5568d3;
+}
+
+.btn-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.logs-table-wrapper {
+  overflow-x: auto;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.logs-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.logs-table thead {
+  background: #667eea;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logs-table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.logs-table tbody tr {
+  border-bottom: 1px solid #e9ecef;
+  transition: background-color 0.2s;
+}
+
+.logs-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.logs-table tbody tr.log-type-info {
+  border-left: 4px solid #17a2b8;
+}
+
+.logs-table tbody tr.log-type-warning {
+  border-left: 4px solid #ffc107;
+}
+
+.logs-table tbody tr.log-type-error {
+  border-left: 4px solid #dc3545;
+  background-color: #fff5f5;
+}
+
+.logs-table tbody tr.log-type-success {
+  border-left: 4px solid #28a745;
+}
+
+.logs-table td {
+  padding: 15px;
+  color: #333;
+  font-size: 0.95rem;
+  vertical-align: top;
+}
+
+.log-time {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  color: #666;
+  white-space: nowrap;
+}
+
+.log-type-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.log-type-badge.log-type-info {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+.log-type-badge.log-type-warning {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.log-type-badge.log-type-error {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.log-type-badge.log-type-success {
+  background: #d4edda;
+  color: #155724;
+}
+
+.log-text {
+  max-width: 0;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.log-text pre {
+  margin: 0;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  color: #333;
+  line-height: 1.5;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.pagination-btn {
+  padding: 10px 20px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background: #5568d3;
+}
+
+.pagination-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination-info {
+  font-size: 1rem;
+  color: #666;
+  font-weight: 500;
+}
+
+@media (max-width: 1200px) {
+  .logs-table {
+    font-size: 0.85rem;
+  }
+  
+  .logs-table th,
+  .logs-table td {
+    padding: 10px;
+  }
+
+  .logs-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .logs-info {
+    justify-content: space-between;
+  }
+}

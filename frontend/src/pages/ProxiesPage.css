@@ -1,0 +1,244 @@
+.proxies-container {
+  width: 100%;
+}
+
+.proxies-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.filter-group {
+  display: flex;
+  gap: 10px;
+}
+
+.filter-btn {
+  padding: 8px 20px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+  color: #666;
+}
+
+.filter-btn:hover {
+  background: #f0f0f0;
+  border-color: #667eea;
+}
+
+.filter-btn.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.btn-add {
+  padding: 10px 20px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.btn-add:hover {
+  background: #5568d3;
+}
+
+.proxies-table-wrapper {
+  overflow-x: auto;
+}
+
+.proxies-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.proxies-table thead {
+  background: #667eea;
+  color: white;
+}
+
+.proxies-table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.proxies-table tbody tr {
+  border-bottom: 1px solid #e9ecef;
+  transition: background-color 0.2s;
+}
+
+.proxies-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.proxies-table td {
+  padding: 15px;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.ip-cell {
+  font-family: 'Courier New', monospace;
+  font-weight: 600;
+  color: #667eea;
+}
+
+.password-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.password-value {
+  font-family: 'Courier New', monospace;
+  min-width: 100px;
+}
+
+.toggle-password-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 5px;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+
+.toggle-password-btn:hover {
+  opacity: 1;
+}
+
+.note-cell {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.actions-cell {
+  min-width: 200px;
+}
+
+.actions-buttons {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.check-btn {
+  background: #28a745;
+  color: white;
+}
+
+.check-btn:hover:not(:disabled) {
+  background: #218838;
+}
+
+.check-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.edit-btn {
+  background: #ffc107;
+  color: #333;
+}
+
+.edit-btn:hover {
+  background: #e0a800;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #c82333;
+}
+
+.restore-btn {
+  background: #17a2b8;
+  color: white;
+}
+
+.restore-btn:hover {
+  background: #138496;
+}
+
+.spinner {
+  display: inline-block;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.check-success {
+  color: #28a745;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.check-failed {
+  color: #dc3545;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.check-result {
+  margin-top: 5px;
+  font-size: 0.85rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.check-result.working {
+  background: #d4edda;
+  color: #155724;
+}
+
+.check-result.failed {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+@media (max-width: 1200px) {
+  .proxies-table {
+    font-size: 0.85rem;
+  }
+  
+  .proxies-table th,
+  .proxies-table td {
+    padding: 10px;
+  }
+}
